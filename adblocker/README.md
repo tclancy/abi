@@ -21,7 +21,7 @@ link suggestions (Chrome/Firefox/Safari, desktop/mobile/iOS).
     storageKey: 'my_site_dismissed',
   };
 </script>
-<script src="adblock-notice.js"></script>
+<script src="https://raw.githubusercontent.com/tclancy/abi/refs/heads/main/adblocker/adblock-notice.js"></script>
 ```
 
 The script creates a bait element (class names targeted by common filter
